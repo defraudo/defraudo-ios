@@ -1,0 +1,33 @@
+Defraudo SDK License
+
+Copyright (c) 2026 Defraudo. All rights reserved.
+
+By installing, accessing or using this SDK you accept this licence. If you do not accept it, do not install,
+access or use the SDK. The SDK is licensed, not sold.
+
+1. Grant. Subject to your agreement with Defraudo for the Defraudo service (the "Agreement"), you may use this
+   SDK, in the compiled form Defraudo publishes, only to send data to the Defraudo service, and you may embed
+   and redistribute it as part of your own applications distributed to your end users.
+
+2. Restrictions. You may not (a) use the SDK with any service other than the Defraudo service;
+   (b) decompile, disassemble or otherwise reverse engineer the SDK, except to the extent applicable law
+   expressly permits it despite this restriction; (c) modify the SDK or create derivative works of it;
+   (d) distribute the SDK on its own, outside your applications; (e) remove or alter this licence or any
+   copyright notice.
+
+3. Your end users. The SDK collects device data from the devices your applications run on and sends it to the
+   Defraudo service. You are responsible for informing your end users of this collection and for obtaining
+   any consent applicable law requires before the SDK collects data.
+
+4. Ownership. Defraudo keeps all rights, title and interest in the SDK. No rights are granted except as
+   stated in section 1.
+
+5. Termination. These rights end when the Agreement ends or when you breach this licence. On termination you
+   must stop distributing new versions of your applications that contain the SDK.
+
+6. No warranty. THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT PERMITTED BY LAW,
+   DEFRAUDO IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SDK OR ITS USE.
+
+7. Agreement. Liability, governing law, jurisdiction and anything this licence does not address are governed
+   by the Agreement. Defraudo may change this licence for future versions of the SDK; each version is
+   governed by the licence published with it.
