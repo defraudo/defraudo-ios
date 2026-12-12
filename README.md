@@ -11,7 +11,7 @@ Swift Package Manager: add `https://github.com/defraudo/defraudo-ios` and the `D
 CocoaPods (the CocoaPods trunk is read-only, so the spec comes by URL):
 
 ```ruby
-pod 'Defraudo', :podspec => 'https://raw.githubusercontent.com/defraudo/defraudo-ios/0.1.0/Defraudo.podspec'
+pod 'Defraudo', :podspec => 'https://raw.githubusercontent.com/defraudo/defraudo-ios/0.2.0/Defraudo.podspec'
 ```
 
 ## Use
@@ -31,8 +31,10 @@ Full guide: https://docs.defraudo.com.
 
 ## App Store privacy
 
-The framework ships a privacy manifest. In your App Privacy answers: Device ID, linked to the user, not used for
-tracking, purpose App Functionality (fraud prevention).
+The framework ships a privacy manifest. In your App Privacy answers declare Device ID and Coarse Location (Defraudo
+derives an approximate location from the IP address of each collect): both linked to the user, not used for tracking,
+purpose App Functionality (fraud prevention). The SDK accepts only HTTPS endpoints; plain HTTP is
+allowed only for a local development server (`localhost`, `127.0.0.1`, `::1`, `10.0.2.2`).
 
 ## Licence
 
